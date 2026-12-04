@@ -14,7 +14,7 @@ The project demonstrates how a simple IR sensor can be connected to an ESP8266 a
 - IR sensor digital input
 - Real-time object detection
 - DETECTED and NOT DETECTED status
-- KiwisIoT IoT dashboard integration
+- KiwisIoT  dashboard integration
 - Wi-Fi-based IoT monitoring
 - Arduino-based IoT project
 - Suitable for student and engineering IoT projects
