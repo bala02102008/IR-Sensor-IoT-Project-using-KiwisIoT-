@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/35867713/README.1.md)
+
 # ESP8266 IR Sensor IoT Project with KiwisIoT 📡
 
 Build an ESP8266 IR sensor IoT project to detect objects in real time using an IR sensor, ESP8266 NodeMCU, Arduino, and KiwisIoT.
@@ -7,13 +7,7 @@ In this project, the ESP8266 reads the digital output of an IR sensor module, de
 
 The project demonstrates how a simple IR sensor can be connected to an ESP8266 and used for remote object monitoring through an IoT dashboard.
 
-## 📸 Project Preview
 
-### Hardware Setup (Real-Time)
-![Real Time Circuit](images/real_time_circuit_image.jpeg)
-
-### KiwisIoT Dashboard Output
-![KiwisIoT Dashboard](images/kiwisiot_dashboard.png)
 
 ## 🚀 Project Highlights
 - ESP8266-based object detection
@@ -24,6 +18,10 @@ The project demonstrates how a simple IR sensor can be connected to an ESP8266 a
 - Wi-Fi-based IoT monitoring
 - Arduino-based IoT project
 - Suitable for student and engineering IoT projects
+
+### KiwisIoT Dashboard Output
+<img width="1890" height="838" alt="kiwisiot_dashboard" src="https://github.com/user-attachments/assets/b14a6c85-c9e6-4033-bc06-c2757c32ba3a" />
+
 
 ## 📋 Project Overview
 An IR (Infrared) sensor module can detect objects by using infrared light.
@@ -61,7 +59,9 @@ IoT Dashboard
 | GND              | GND             |
 | OUT              | Digital GPIO pin (as shown in the diagram) |
 
-![Circuit Diagram](images/circuit_diagram.png)
+
+<img width="1500" height="1049" alt="circuit_diagram (2)" src="https://github.com/user-attachments/assets/12328c3f-32fb-4532-8003-c9939df1afbc" />
+
 
 ## 💡 Why This Project?
 This project demonstrates how a simple IR sensor can be connected to an ESP8266 and integrated with an IoT platform.
@@ -105,6 +105,9 @@ By building this project, you will learn how to:
 - KiwisIoT account
 - Wi-Fi connection
 
+### Hardware Setup (Real-Time)
+<img width="916" height="1350" alt="real_time_circuit_image (1)" src="https://github.com/user-attachments/assets/a7ff3c01-f71b-437f-9eb4-c928c4b0ec3a" />
+
 ## Common KiwisIoT Setup
 Before starting this project, complete the common **KiwisIoT Arduino Setup Guide**.
 
@@ -121,7 +124,6 @@ The setup guide covers:
 
 The common setup guide is available in the parent `esp8266` directory:
 
-[Open the KiwisIoT Arduino Setup Guide](../README.md)
 
 ## 🛠️ Technologies Used
 - ESP8266 NodeMCU
